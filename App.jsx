@@ -1,0 +1,12 @@
+import Button from "./Button.jsx";
+import ToDo from "./ToDo.jsx";
+
+function App() {
+  return (
+    <>
+      <ToDo />
+    </>
+  );
+}
+
+export default App;
